@@ -446,7 +446,8 @@ export const ARTICLES: Article[] = [
       { type: 'exercises', ids: ['calves_standing_slow'], caption: 'Le mouvement : monter le plus haut possible sur la pointe, redescendre en contrôlant.' },
       { type: 'h2', text: 'Les repères' },
       { type: 'p', text: 'Le chiffre le plus souvent cité : **25 montées**, considéré comme normal chez l\'adulte (Lunsford et Perry, 1995). Les façons de faire le test varient beaucoup d\'une étude à l\'autre (Hébert-Losier, 2009). Le plus utile reste donc de **te comparer à toi-même**, d\'une fois sur l\'autre, avec le même protocole.' },
-      { type: 'p', text: '[À valider par le kiné : le repère visé chez les coureurs, et à partir de quel écart entre les deux jambes il faut s\'en occuper.]' },
+      { type: 'p', text: "Une étude plus récente, sur 566 adultes, donne des repères selon le sexe : 24 montées en médiane chez les hommes, 21 chez les femmes, debout sur une planche inclinée de 10°. Les hommes jeunes et actifs en font le plus (Hébert-Losier, 2017). Je n'ai pas trouvé de repère propre aux coureurs." },
+      { type: 'p', text: "La même étude montre qu'un même test peut varier d'environ 6 montées d'un jour à l'autre. Un écart plus petit, entre deux tests ou entre tes deux jambes, ne veut donc pas dire grand-chose. Un écart plus grand, et qui se retrouve d'un test à l'autre, mérite qu'on s'en occupe." },
       { type: 'h2', text: 'Mon résultat' },
       { type: 'p', text: '[À compléter : jambe droite … montées, jambe gauche … montées. Ce que tu as ressenti, où ça brûlait.]' },
       { type: 'h2', text: 'Et après' },
@@ -469,6 +470,7 @@ export const ARTICLES: Article[] = [
     sources: [
       'Lunsford BR, Perry J. The standing heel-rise test for ankle plantar flexion: criterion for normal. Physical Therapy, 1995.',
       'Hébert-Losier K, Newsham-West RJ, Schneiders AG, Sullivan SJ. Raising the standards of the calf-raise test: a systematic review. Journal of Science and Medicine in Sport, 2009.',
+      'Hébert-Losier K, Wessman C, Alricsson M, Svantesson U. Updated reliability and normative values for the standing heel-rise test in healthy adults. Physiotherapy, 2017.',
     ],
   },
   {
