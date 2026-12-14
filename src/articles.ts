@@ -558,7 +558,7 @@ export const ARTICLES: Article[] = [
       { type: 'h2', text: "Ce que j'ai changé" },
       { type: 'p', text: "[À compléter : ce que tu as modifié en route et pourquoi (la sortie test faite le mercredi 14 octobre au lieu du vendredi 16 ? l'objectif passé de 3 h 15 à 3 h 20 ?).]" },
       { type: 'h2', text: 'Ce que ça a donné à Bordeaux' },
-      { type: 'p', text: "[À compléter après la course.]" },
+      { type: 'p', text: "Le 8 novembre, j'ai couru Bordeaux en 3 h 22, sans crampe. C'est 7 minutes de plus que l'objectif du plan, et 2 de plus que les 3 h 20 que je visais le jour de la course. Le récit complet est dans [mon article sur la course](/articles/marathon-bordeaux-2026/)." },
       { type: 'h2', text: 'Les limites' },
       { type: 'p', text: "Une IA ne te voit pas courir, ne sait pas si tu as mal, et ne connaît de toi que ce que tu lui dis. [À compléter : ce que tu en penses après coup.]" },
       { type: 'try', items: ['Les [séances Marathon](/marathon/) de Coriace, pour remplir la case « renfo » de ton plan.'] },
